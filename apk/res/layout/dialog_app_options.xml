@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_sheet" android:paddingTop="20.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textColor="@color/text_secondary" android:ellipsize="end" android:id="@id/dlg_title" android:paddingLeft="28.0dp" android:paddingTop="4.0dp" android:paddingRight="28.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="@font/outfit_light" android:letterSpacing="0.05" />
+    <TextView android:id="@id/opt_open" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/opt_pin" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/opt_hide" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/opt_lock" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/opt_info" android:text="@string/app_info" style="@style/FocusSheetOption" />
+</LinearLayout>

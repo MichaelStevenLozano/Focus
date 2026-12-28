@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:background="@color/bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.focus.launcher.SnapPager android:id="@id/pager" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never">
+        <LinearLayout android:orientation="horizontal" android:id="@id/pages" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <include android:id="@id/page_home" layout="@layout/page_home" />
+            <include android:id="@id/page_tools" layout="@layout/page_tools" />
+        </LinearLayout>
+    </com.focus.launcher.SnapPager>
+</FrameLayout>

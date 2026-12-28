@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_dialog" android:paddingTop="24.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@color/text_primary" android:id="@id/wellbeing_title" android:paddingLeft="28.0dp" android:paddingRight="28.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/section_wellbeing" android:fontFamily="@font/outfit_regular" android:letterSpacing="0.04" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/text_secondary" android:id="@id/wellbeing_info" android:paddingLeft="28.0dp" android:paddingTop="4.0dp" android:paddingRight="28.0dp" android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dp" />
+    <TextView android:id="@id/wellbeing_open" android:text="@string/usage_open_settings" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/wellbeing_copy" android:text="@string/usage_copy_command" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/wellbeing_recheck" android:text="@string/usage_recheck" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/wellbeing_close" android:text="@string/dialog_close" style="@style/FocusSheetOption" />
+</LinearLayout>

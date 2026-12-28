@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_dialog" android:paddingLeft="28.0dp" android:paddingTop="24.0dp" android:paddingRight="28.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@color/text_primary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/weather_city_title" android:fontFamily="@font/outfit_regular" />
+    <EditText android:textSize="19.0sp" android:textColor="@color/text_primary" android:textColorHint="@color/text_hint" android:id="@id/city_input" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:hint="@string/weather_city_hint" android:maxLines="1" android:singleLine="true" android:inputType="textCapWords" android:imeOptions="actionSearch|flagNoExtractUi" android:fontFamily="@font/outfit_light" />
+    <View android:background="@color/divider" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="6.0dp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/text_hint" android:id="@id/city_status" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:fontFamily="@font/outfit_light" />
+    <LinearLayout android:orientation="vertical" android:id="@id/city_results" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+        <TextView android:textSize="15.0sp" android:textColor="@color/danger" android:id="@id/city_remove" android:background="?android:selectableItemBackground" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/weather_city_remove" />
+        <TextView android:textSize="15.0sp" android:id="@id/city_search" android:background="?android:selectableItemBackground" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/weather_search" />
+    </LinearLayout>
+</LinearLayout>

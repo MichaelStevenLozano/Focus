@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_sheet" android:paddingTop="20.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textColor="@color/text_secondary" android:ellipsize="end" android:id="@id/tool_menu_title" android:paddingLeft="28.0dp" android:paddingTop="4.0dp" android:paddingRight="28.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="@font/outfit_regular" android:letterSpacing="0.04" />
+    <TextView android:id="@id/tool_menu_up" android:text="@string/tool_menu_up" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/tool_menu_down" android:text="@string/tool_menu_down" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/tool_menu_settings" android:text="@string/tool_menu_settings" style="@style/FocusSheetOption" />
+    <TextView android:id="@id/tool_menu_remove" android:text="@string/tool_menu_remove" style="@style/FocusSheetOption" />
+</LinearLayout>

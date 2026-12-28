@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_pill" android:paddingLeft="6.0dp" android:paddingTop="2.0dp" android:paddingRight="4.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:textSize="15.0sp" android:textColor="@color/text_primary" android:textColorHint="@color/text_hint" android:id="@id/tasks_input" android:background="@null" android:paddingLeft="14.0dp" android:paddingTop="11.0dp" android:paddingRight="8.0dp" android:paddingBottom="11.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/tasks_new_hint" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" android:inputType="textCapSentences" android:imeOptions="actionDone|flagNoExtractUi" android:fontFamily="@font/outfit_regular" />
+        <TextView android:textSize="24.0sp" android:textColor="@color/accent_sage" android:id="@id/tasks_add" android:background="?android:selectableItemBackgroundBorderless" android:paddingLeft="14.0dp" android:paddingTop="4.0dp" android:paddingRight="12.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" android:fontFamily="@font/outfit_light" />
+    </LinearLayout>
+    <View android:background="@color/divider" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/tasks_rows" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/text_hint" android:id="@id/tasks_empty" android:paddingTop="18.0dp" android:paddingBottom="18.0dp" android:visibility="gone" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tasks_empty" android:fontFamily="@font/outfit_light" />
+</LinearLayout>

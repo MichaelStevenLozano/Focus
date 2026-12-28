@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="language_names">
+        <item>Español</item>
+        <item>English</item>
+    </string-array>
+    <string-array name="accent_names">
+        <item>Verde salvia</item>
+        <item>Azul niebla</item>
+        <item>Ámbar</item>
+        <item>Blanco</item>
+        <item>Lavanda</item>
+        <item>Coral</item>
+    </string-array>
+    <string-array name="text_size_names">
+        <item>Pequeño</item>
+        <item>Normal</item>
+        <item>Grande</item>
+    </string-array>
+    <string-array name="clock_size_names">
+        <item>Pequeño</item>
+        <item>Normal</item>
+        <item>Grande</item>
+    </string-array>
+    <string-array name="font_weight_names">
+        <item>Fino</item>
+        <item>Ligero</item>
+        <item>Normal</item>
+    </string-array>
+    <string-array name="align_names">
+        <item>Izquierda</item>
+        <item>Centro</item>
+        <item>Derecha</item>
+    </string-array>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="tasks_pending">
+        <item quantity="other">%1$d pending</item>
+        <item quantity="one">1 pending</item>
+    </plurals>
+    <plurals name="wellbeing_unlocks">
+        <item quantity="other">%1$d unlocks</item>
+        <item quantity="one">1 unlock</item>
+    </plurals>
+    <plurals name="weather_relative_days">
+        <item quantity="other">%1$d days ago</item>
+        <item quantity="one">1 day ago</item>
+    </plurals>
+</resources>

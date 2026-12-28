@@ -1,0 +1,14 @@
+# Build outputs
+/build/
+/dist/
+/apk/build/
+
+# Local keystores
+/keystore/
+*.keystore
+*.jks
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store

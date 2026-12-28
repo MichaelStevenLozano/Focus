@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#ff000000</color>
+    <color name="text_primary">#fff2f2f2</color>
+    <color name="text_secondary">#ff8a8a8a</color>
+    <color name="text_hint">#ff5a5a5a</color>
+    <color name="divider">#ff161616</color>
+    <color name="sheet_bg">#ff0d0d0d</color>
+    <color name="dialog_bg">#ff0d0d0d</color>
+    <color name="danger">#ffe08585</color>
+    <color name="accent_sage">#ffa8c8b4</color>
+    <color name="ic_launcher_bg">#ff000000</color>
+    <color name="track">#33ffffff</color>
+</resources>
